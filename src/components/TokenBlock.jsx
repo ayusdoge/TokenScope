@@ -1,0 +1,2 @@
+import React from 'react';
+export default function TokenBlock({token,id,selected,hovered,onClick,onEnter,onLeave}) { return <button className={`token-block ${selected?'selected':''} ${hovered?'token-hovered':''}`} onClick={onClick} onMouseEnter={onEnter} onMouseLeave={onLeave} title={`Position ${token.position} · ${token.text.length} characters`}><span className="token-text">{token.text}</span><small>#{String(id).padStart(3,'0')} · {token.position}</small></button>; }

@@ -1,0 +1,77 @@
+/* A calmer single workspace with only Lab and History as primary destinations. */
+.simple-layout{display:block;max-width:1120px;padding:30px 32px 60px}
+.simple-layout .workspace{width:100%}
+.topbar{gap:40px;padding-left:max(calc((100vw - 1120px)/2),32px);padding-right:max(calc((100vw - 1120px)/2),32px)}
+.main-nav{gap:6px}
+.main-nav button{min-width:72px;justify-content:center;border:0;border-radius:6px;padding:9px 13px;font-size:11px;font-weight:600;color:#777970}
+.main-nav button span{display:none}
+.main-nav button.active{background:#e8ede2;color:#4c6749}
+.simple-layout .page-heading{align-items:center;margin-bottom:18px}
+.simple-layout .page-heading h1{font-size:30px}
+.simple-layout .input-card{padding:13px 16px 10px}
+.simple-layout .tab-row{margin:17px 0 10px;padding-bottom:0;gap:5px}
+.simple-layout .tab-row button{padding:8px 11px;border-radius:5px;font-size:9px}
+.simple-layout .panel{padding:19px 21px 16px}
+.simple-layout .stats-grid{gap:8px;margin-bottom:18px}
+.simple-layout .stat-card{min-height:79px;padding:10px 12px}
+.simple-layout .lower-grid{display:block;margin-top:12px}
+.simple-layout .teach-card{padding:13px 16px}
+.simple-layout .teach-card h3{margin-bottom:6px}
+.simple-layout .teach-card>p{min-height:0;margin:0 0 8px}
+.simple-layout .teach-card details{display:inline-block;border:0;margin-left:12px;padding:0}
+.vocab-tools{position:relative;align-self:flex-start}
+.vocab-tools summary{list-style:none;border:1px solid var(--line);border-radius:5px;background:#fffefa;padding:8px 10px;color:#697568;font-size:10px;cursor:pointer}
+.vocab-tools summary::-webkit-details-marker{display:none}
+.vocab-tools summary:after{content:'⌄';margin-left:8px}
+.vocab-tools[open]{z-index:5}
+.vocab-tools .toolbar{position:absolute;right:0;top:35px;z-index:10;display:flex;flex-direction:column;align-items:stretch;min-width:150px;padding:7px;background:#fffefa;border:1px solid var(--line);border-radius:7px;box-shadow:0 8px 24px #2527201c}
+.vocab-tools .button{font-size:10px;text-align:left;white-space:nowrap}
+.history-page{background:transparent}
+.history-page .page-heading{background:#fffefa;border:1px solid var(--line);border-radius:9px;padding:20px 22px}
+.history-page-list{display:grid;gap:7px}
+.history-page-item{display:flex;align-items:center;gap:13px;border:1px solid var(--line);border-radius:7px;background:#fffefa;padding:7px 12px}
+.history-index{width:27px;color:#879378;font:10px var(--mono)}
+.history-page-sentence{flex:1;min-width:0;text-align:left;border:0;background:transparent;padding:7px 0;font:500 13px Manrope,sans-serif}
+.history-page-sentence small{display:block;margin-top:4px;color:#929489;font:9px 'DM Sans';opacity:0;transition:opacity .15s}
+.history-page-item:hover .history-page-sentence small{opacity:1}
+.history-page-item .delete-one{font-size:20px;padding:6px 9px}
+.history-comparison{margin-top:14px;padding:18px 20px;background:#fffefa;border:1px solid var(--line);border-radius:8px}
+.history-comparison h2{font:700 15px Manrope;margin:0 0 12px}
+.history-comparison .select-pair{max-width:650px}
+.history-comparison>p{font-size:10px;color:#777970;margin:6px 0}
+.history-empty{text-align:center;padding:45px 16px;background:#fffefa;border:1px dashed var(--line);border-radius:8px}
+.history-empty h3{font:700 17px Manrope;margin:0 0 5px}
+.history-empty p{color:#8c8e83;font-size:11px;margin:0 0 14px}
+@media(max-width:800px){
+ .simple-layout{padding:22px 16px 50px}
+ .topbar{padding:0 16px;gap:12px}
+ .main-nav{display:flex;gap:3px}
+ .main-nav button{min-width:unset;padding:8px 10px;font-size:10px}
+ .top-actions{margin-left:auto}
+ .simple-layout .page-heading{align-items:flex-start;flex-direction:column}
+ .simple-layout .heading-actions{align-self:flex-end}
+}
+@media(max-width:520px){
+ .simple-layout{padding:19px 12px 42px}
+ .topbar{height:61px;padding:0 10px;gap:7px}
+ .brand{font-size:15px;gap:7px}
+ .brand-mark{width:28px;height:28px}
+ .brand small{font-size:6px;letter-spacing:.8px}
+ .main-nav button{padding:7px 8px;font-size:9px}
+ .top-actions{gap:5px}
+ .live-toggle{font-size:0;padding:8px;width:31px;height:31px}
+ .live-toggle i{margin:0}
+ .presentation-btn{padding:8px 10px}
+ .simple-layout .page-heading h1{font-size:25px}
+ .simple-layout .heading-actions{align-self:stretch}
+ .simple-layout .heading-actions .button{flex:1}
+ .simple-layout .panel{padding:16px 12px}
+ .simple-layout .tab-row{justify-content:flex-start;overflow:auto}
+ .simple-layout .tab-row button{white-space:nowrap}
+ .history-page .page-heading{padding:15px 13px}
+ .history-page .heading-actions{width:100%}
+ .history-page .heading-actions .button{flex:1}
+ .history-page-item{gap:8px;padding:6px 8px}
+ .history-page-sentence{font-size:11px}
+ .simple-layout .teach-card details{display:block;margin:10px 0 0}
+}

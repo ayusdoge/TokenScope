@@ -1,0 +1,72 @@
+/* Brighter accents, kept on the existing warm research-lab canvas. */
+:root{
+  --ink:#1d3029;
+  --muted:#69776f;
+  --line:#dfe5dc;
+  --paper:#fffefa;
+  --green:#117b58;
+  --lime:#d8efe2;
+  --amber:#d28a18;
+  background:#f3f5ef;
+}
+body{background:#f3f5ef;color:var(--ink)}
+.topbar{background:#fff}
+.brand-mark{background:#11825c;box-shadow:0 4px 10px #11825c30}
+.brand-light{color:#117b58}
+.main-nav button.active{background:#e0f2e7;color:#08734f;box-shadow:inset 0 0 0 1px #c1e5d0}
+.live-toggle.on{color:#08734f;border-color:#9ed4b4;background:#e5f5e9}
+.live-toggle.on i,.live-dot{background:#17a56d;box-shadow:0 0 0 3px #d8f0e1}
+.presentation-btn{background:#21352c;border-color:#21352c}
+.button.accent,.demo-card button{background:#11825c;box-shadow:0 3px 8px #11825c25}
+.button.accent:hover,.demo-card button:hover{background:#086b49}
+.button.dark{background:#23332d}
+.input-card:focus-within{border-color:#86c6a0;box-shadow:0 0 0 3px #dff2e5,0 5px 16px #183c2810}
+.input-card label{color:#47745e}
+.simple-layout .tab-row button.selected{background:#147b57;color:white;border-color:#147b57;box-shadow:0 3px 8px #147b5730}
+.simple-layout .tab-row button:not(.selected):hover{background:#edf5ee;color:#177650}
+.stat-card{border-color:#e4e6dd;background:#fff}
+.stat-card:nth-child(1){border-top:3px solid #119163;background:linear-gradient(180deg,#eef8f1 0%,#fff 60%)}
+.stat-card:nth-child(2){border-top:3px solid #d69a22;background:linear-gradient(180deg,#fff7e7 0%,#fff 60%)}
+.stat-card:nth-child(3){border-top:3px solid #e66c4b;background:linear-gradient(180deg,#fff0eb 0%,#fff 60%)}
+.stat-card:nth-child(4){border-top:3px solid #218f94;background:linear-gradient(180deg,#eaf7f6 0%,#fff 60%)}
+.stat-card:nth-child(1)>span{color:#188052}.stat-card:nth-child(2)>span{color:#a87510}.stat-card:nth-child(3)>span{color:#c35237}.stat-card:nth-child(4)>span{color:#167a7e}
+.word-chip{color:#284638;border-color:#d3e8d9}
+.table-wrap tbody tr:nth-child(4n+1) .word-chip{background:#d7f2e1!important;border-color:#a8d9b8;color:#176342}
+.table-wrap tbody tr:nth-child(4n+2) .word-chip{background:#fff0c9!important;border-color:#efd17c;color:#79580c}
+.table-wrap tbody tr:nth-child(4n+3) .word-chip{background:#ffe2d8!important;border-color:#edb4a0;color:#8c412a}
+.table-wrap tbody tr:nth-child(4n) .word-chip{background:#d9f0ef!important;border-color:#a8d6d3;color:#1d6261}
+.frequency-cell .bar i{background:#1b9a68}
+.table-wrap tbody tr:hover{background:#f4faf5}
+.token-block{background:#ddf2e5;border-color:#add9bd;color:#1d5137}
+.token-block:nth-child(4n+2){background:#fff0cf;border-color:#efd28c;color:#725211}
+.token-block:nth-child(4n+3){background:#fce4dc;border-color:#efbdad;color:#793c2d}
+.token-block:nth-child(4n){background:#dff1f0;border-color:#acd7d5;color:#1f5c5b}
+.token-block:hover,.token-block.selected{border-color:#18845b;box-shadow:0 5px 14px #27765026}
+.token-hovered{outline-color:#db951e}
+.source-fragment.highlighted{background:#ffe49f;box-shadow:0 0 0 2px #ffe49f}
+.simulation-banner{background:#fff3d7;border-color:#efd89d;color:#8b5e0e}
+.representation-mark.spelling{background:#dff2e4;color:#0d754d}
+.representation-mark.context{background:#ffe8de;color:#bd5736}
+.legend-dot.spelling{background:#13855a}
+.legend-dot.context{background:#e66c4b}
+.plot-point.spelling{fill:#16865b}
+.plot-point.context{fill:#e66d4b}
+.plot-point{filter:drop-shadow(0 1px 1px #1e2a2030)}
+.note-strip{background:#edf5ed;color:#50695a}
+.note-strip>span{color:#148353}
+.note-strip.warning{background:#fff5dc;color:#775b29}
+.note-strip.warning>span{color:#c88715}
+.history-page-item:hover{border-color:#a7d2b5;box-shadow:0 3px 12px #1d503010}
+.history-page-item:hover .history-index{color:#117b58}
+.history-comparison{border-top:3px solid #d59b26}
+.score-row>strong{color:#108259}
+.pipeline-stage.active{background:#e3f2e5;border-color:#82bd94;box-shadow:0 2px 8px #1984511c}
+.stage-explainer{background:#edf6ed}
+.history-empty .empty-orbit{background:#e3f2e6;color:#11825c}
+.vocab-tools summary:hover{border-color:#9acaaa;color:#117b58}
+.graph-empty{background:#f8fbf6}
+@media(prefers-reduced-motion:no-preference){
+ .stat-card,.token-block,.button,.main-nav button,.tab-row button,.plot-point{transition:background-color .18s,border-color .18s,color .18s,box-shadow .18s,transform .18s}
+ .token-block:hover{transform:translateY(-3px)}
+ .button.accent:hover{transform:translateY(-1px)}
+}
