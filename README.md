@@ -1,5 +1,9 @@
 # TokenScope — Inside the Language Model
 
+**[Open the live demo](https://tokenscope-indol.vercel.app/)**
+
+![TokenScope embedding graph for a sample sentence](./docs/screenshot.jpg)
+
 TokenScope is a local, classroom-ready React + Vite application that makes a language-processing pipeline visible. It demonstrates how text can become vocabulary entries, tokens, numeric lookup IDs, feature vectors, and a 2D projection.
 
 ## Run locally
